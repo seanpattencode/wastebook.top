@@ -1,0 +1,13 @@
+Wastebook / BitTorrent
+
+The publisher signed the torrent hash. A second computer
+looked it up in the public DHT and downloaded the page
+over an SSH-assisted BitTorrent connection.
+
+Public key (Ed25519, BEP 46, no salt)
+511389b8f9e4332247761d9951a78cf6442a2d871ba30b52201bb57a7a4b0ace
+
+01 / Torrent hash
+9422b9fc16443aa55883e26e7ce8082da64b92ae
+Page SHA-256
+cc2691245ea22f262fd14839f762829929ec10b8714a01f709a576fcfa4b9b82
