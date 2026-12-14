@@ -1,13 +1,21 @@
 Wastebook / BitTorrent
+14 December 2026, New York
 
-The publisher signed the torrent hash. A second computer
-looked it up in the public DHT and downloaded the page
-over an SSH-assisted BitTorrent connection.
+A signed BEP 46 update pointed to a new copy of this HTML.
+The first seeder stopped. A Raspberry Pi found the same
+update in the public DHT and downloaded all 763 bytes from the
+second peer. Both transfers used BitTorrent over SSH.
 
-Public key (Ed25519, BEP 46, no salt)
+https://torrent.wastebook.top/ serves the second peer's file.
+https://wastebook.top/torrent serves the Pi's copy.
+
+Ed25519 public key (no salt)
 511389b8f9e4332247761d9951a78cf6442a2d871ba30b52201bb57a7a4b0ace
 
-01 / Torrent hash
+01 / torrent hash
 9422b9fc16443aa55883e26e7ce8082da64b92ae
-Page SHA-256
-cc2691245ea22f262fd14839f762829929ec10b8714a01f709a576fcfa4b9b82
+02 / torrent hash
+1e00a2f762ca99195368d833dd95a87a6cedf892
+
+02 / SHA-256 on all three computers
+2c6439afefb71a542463367b35dbe4d0612bb42731e304c73f760dd1b980d06e
